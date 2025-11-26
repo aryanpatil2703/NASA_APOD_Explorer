@@ -1,0 +1,17 @@
+# Java
+/target/
+*.class
+
+# Maven wrapper
+.mvn/
+
+# IDE
+.idea/
+.vscode/
+
+# Node
+/node_modules/
+/frontend/node_modules/
+
+# Logs
+*.log
