@@ -120,11 +120,3 @@ Alternatively, host the frontend separately (CDN / static host) and point the cl
 - Improvements, bug fixes, or UI polish are welcome. Open a PR and describe the change.
 
 ---
-
-If you'd like, I can also:
-
-- Add a small project logo to the header and wire it into the frontend UI,
-- Add a one-command script to run both backend and frontend concurrently for dev (e.g. using `concurrently`), or
-- Produce an environment example file `.env.example` for the frontend/backend.
-
-If you want any of those, tell me which and I'll add them.
